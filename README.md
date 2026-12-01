@@ -25,7 +25,7 @@ current and historical enrollment reporting.
 All project data is synthetic. No real student records should be committed.
 
 ## Status
-- [x] Databricks workspace and Bronze tables created
+- [x] Snowflake workspace and Bronze tables created
 - [x] Synthetic assignment events inserted
 - [ ] Silver bitemporal history
 - [ ] Gold reporting tables
